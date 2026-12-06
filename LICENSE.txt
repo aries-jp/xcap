@@ -1,0 +1,53 @@
+xcap 利用規約
+
+Copyright (c) 2026 aries
+
+1. 本ソフト（xcap）は、無料で自由に使えます。個人・仕事・団体を問わず、台数や期間の制限もありません。
+
+2. 本ソフトの著作権は作者（aries）が持っています。著作権は放棄していません。
+
+3. 本ソフトの転載（再配布）は、作者への連絡なしでかまいません。そのときは、次の3つを守ってください。
+   - zip の中身を変えずに、そのまま配ること
+   - 無料で配ること
+   - 作者名（aries）と配布元（https://github.com/aries-jp/xcap）を書くこと
+
+4. 本ソフトの改変・逆アセンブル・逆コンパイルを禁止します。
+
+5. 本ソフトは、何の保証もなく「そのまま」提供します。本ソフトを使ったこと、または使えなかったことによって生じたどのような損害についても、作者は責任を負いません。
+
+6. 本ソフトで保存した画像の著作権は、投稿した人などの権利者にあります。自分で見るための保存や、法律で認められた引用の範囲を超えて公開・配布するときは、権利者の許可を取ってください。肖像権や X の利用規約にも気をつけてください。画像の扱いは利用者の責任です。
+
+7. 本ソフトは、ほかの人が作ったオープンソースのライブラリを使っています。それらの著作権表示とライセンスは THIRD_PARTY_LICENSES.txt にあります。
+
+8. この規約は、予告なく変わることがあります。
+
+X は X Corp. の商標です。本ソフトは X Corp. とは関係がありません。
+
+----------------------------------------------------------------------
+
+xcap Terms of Use (English translation)
+
+If the Japanese text above and this translation differ, the Japanese text prevails.
+
+Copyright (c) 2026 aries
+
+1. xcap ("the Software") is free to use, for personal, business or organizational use, with no limit on the number of computers or the period of use.
+
+2. The copyright of the Software belongs to the author (aries). The author does not waive the copyright.
+
+3. You may redistribute the Software without contacting the author, on these three conditions:
+   - Distribute the zip file as it is, without changing its contents.
+   - Distribute it free of charge.
+   - State the author's name (aries) and the original download page (https://github.com/aries-jp/xcap).
+
+4. Modifying, disassembling or decompiling the Software is prohibited.
+
+5. The Software is provided "as is", without warranty of any kind. The author is not liable for any damage caused by using or being unable to use the Software.
+
+6. The copyright of images saved with the Software belongs to the people who posted them or other rights holders. Before publishing or distributing them beyond saving for your own viewing or quoting as permitted by law, get permission from the rights holders. Also mind portrait rights and the X Terms of Service. You are responsible for how you use the images.
+
+7. The Software uses open source libraries made by others. Their copyright notices and licenses are in THIRD_PARTY_LICENSES.txt.
+
+8. These terms may change without notice.
+
+X is a trademark of X Corp. The Software is not affiliated with X Corp.
